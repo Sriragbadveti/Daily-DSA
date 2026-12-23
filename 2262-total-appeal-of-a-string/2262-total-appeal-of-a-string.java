@@ -1,7 +1,7 @@
 class Solution {
     private long getCnt(int[] last,  int idx) {
         long cnt = 0; 
-
+        //REVISEEEE AGAIN
         for(int i = 0; i < 26; i++) {
             if(last[i] != -1) {
                 cnt += last[i] + 1; 
