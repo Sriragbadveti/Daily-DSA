@@ -12,6 +12,7 @@ class Solution {
         }
 
         //now do the pre-processing
+        // we are triple loopin gbecause every are treating every node as the intermediate node and then checking for it...i.e i-> source node , j-> destination node , k-> intermediate node
         for(int k = 0 ; k<numCourses ; k++){
             for(int i = 0 ; i<numCourses; i++){
                 for(int j = 0 ; j<numCourses ; j++){
